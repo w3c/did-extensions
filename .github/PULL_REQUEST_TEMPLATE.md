@@ -28,6 +28,10 @@ Here is an example registration entry:
 
 Your Pull Request will be automatically validated, please ensure that all of the automated tests pass (no errors reported) or your submission will not be reviewed. Common reasons for failed validation includes invalidly formatted JSON files and missing mandatory fields.
 
+Please also refer to the [registration process](https://www.w3.org/TR/did-extensions/#the-registration-process), which contains guidance regarding DID method names and the requierements of the registration entry. 
+
+
+
 ----- DID METHOD REGISTRATION FORM: DELETE EVERYTHING ABOVE THIS LINE ------
 
 ### DID Method Registration
@@ -38,6 +42,7 @@ As a DID method registrant, I have ensured that my DID method registration compl
 - [ ] The DID Method specification [defines the Create, Read, Update, and Deactivate DID Method Operations](https://w3c.github.io/did-core/#method-operations).
 - [ ] The DID Method specification [contains a Security Considerations section](https://w3c.github.io/did-core/#security-requirements).
 - [ ] The DID Method specification [contains a Privacy Considerations section](https://w3c.github.io/did-core/#privacy-requirements).
+- [ ] The DID method name does not impose any concerns about [copyright, trademark, or intellectual property rights on the W3C](https://www.w3.org/TR/did-extensions/#the-registration-process). I addition, I understand that if I am shown to be using a trademarked or copyrighted name in the did method name without appropriate authorization, then the did method registration may be removed.
 - [ ] The JSON file I am submitting has [passed all automated validation tests below](#partial-pull-merging).
 - [ ] The JSON file contains a `contactEmail` address [OPTIONAL].
 - [ ] The JSON file contains a `verifiableDataRegistry` entry [OPTIONAL].
