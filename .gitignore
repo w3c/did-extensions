@@ -6,6 +6,7 @@ vocabs/v1/test.ttl
 *.sw[nop]
 *~
 .vscode
+*.code-workspace
 .DS_Store
 .idea
 unresolveable-test-dids.json
