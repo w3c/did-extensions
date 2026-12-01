@@ -28,7 +28,7 @@ Here is an example registration entry:
 
 Your Pull Request will be automatically validated, please ensure that all of the automated tests pass (no errors reported) or your submission will not be reviewed. Common reasons for failed validation includes invalidly formatted JSON files and missing mandatory fields.
 
-Please also refer to the [registration process](https://www.w3.org/TR/did-extensions/#the-registration-process), which contains guidance regarding DID method names and the requierements of the registration entry. 
+Please also refer to the [registration process](https://www.w3.org/TR/did-extensions/#the-registration-process), which contain requirements regarding DID method names and the corresponding registration entry. 
 
 
 
