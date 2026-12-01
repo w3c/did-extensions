@@ -42,7 +42,7 @@ As a DID method registrant, I have ensured that my DID method registration compl
 - [ ] The DID Method specification [defines the Create, Read, Update, and Deactivate DID Method Operations](https://w3c.github.io/did-core/#method-operations).
 - [ ] The DID Method specification [contains a Security Considerations section](https://w3c.github.io/did-core/#security-requirements).
 - [ ] The DID Method specification [contains a Privacy Considerations section](https://w3c.github.io/did-core/#privacy-requirements).
-- [ ] The DID method name does not impose any concerns about [copyright, trademark, or intellectual property rights on the W3C](https://www.w3.org/TR/did-extensions/#the-registration-process). I addition, I understand that if I am shown to be using a trademarked or copyrighted name in the did method name without appropriate authorization, then the did method registration may be removed.
+- [ ] The DID method registration does not violate [copyright, trademark, or intellectual property rights](https://www.w3.org/TR/did-extensions/#the-registration-process). I understand that such any such violation will result in the rejection or removal of the DID Method registration.
 - [ ] The JSON file I am submitting has [passed all automated validation tests below](#partial-pull-merging).
 - [ ] The JSON file contains a `contactEmail` address [OPTIONAL].
 - [ ] The JSON file contains a `verifiableDataRegistry` entry [OPTIONAL].
