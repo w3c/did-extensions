@@ -1,0 +1,9 @@
+{
+  "name": "grid",
+  "status": "registered",
+  "specification": "https://gridid.tech/did/grid/",
+  "contactName": "AERAX (Enkom LLC)",
+  "contactEmail": "did@aerax.io",
+  "contactWebsite": "https://gridid.tech/",
+  "verifiableDataRegistry": "Grid DHT, with optional HTTPS well-known publication and key transparency log"
+}
