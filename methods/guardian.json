@@ -1,0 +1,9 @@
+{
+  "name": "guardian",
+  "status": "registered",
+  "specification": "https://guardianspec.org/docs/did-guardian-spec-v1.0.0/",
+  "contactName": "Troy Howard",
+  "contactEmail": "didguardian.info@gmail.com",
+  "contactWebsite": "https://guardianspec.org",
+  "verifiableDataRegistry": "Web"
+}
