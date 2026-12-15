@@ -1,0 +1,9 @@
+{
+  "name": "rodit",
+  "status": "registered",
+  "specification": "https://github.com/discernible-io/did-extensions-rodit/blob/main/did-method-rodit.md",
+  "contactName": "Discernible Inc.",
+  "contactEmail": "support@identyclaw.com",
+  "contactWebsite": "https://identyclaw.com",
+  "verifiableDataRegistry": "NEAR Protocol mainnet RODiT registry family genaaaa-identyclaw-com.near \u2026 genzzzz-identyclaw-com.near"
+}
