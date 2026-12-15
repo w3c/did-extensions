@@ -1,0 +1,9 @@
+{
+  "name": "rec",
+  "status": "registered",
+  "verifiableDataRegistry": "RecordWeb Global Namespace Registry and namespace resolvers",
+  "contactName": "Nik Jenzer",
+  "contactEmail": "nik@triebwerkstatt.ch",
+  "contactWebsite": "https://recordweb.org",
+  "specification": "https://recordweb.github.io/rwp/"
+}
