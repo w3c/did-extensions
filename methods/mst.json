@@ -1,0 +1,8 @@
+{
+  "name": "mst",
+  "status": "registered",
+  "specification": "https://github.com/singhritik62/universal-did/blob/main/docs/did-mst-method.md",
+  "contactName": "MST Blockchain",
+  "contactWebsite": "https://mstblockchain.com",
+  "verifiableDataRegistry": "MST Mainnet"
+}
