@@ -1,0 +1,9 @@
+{
+    "name": "seshat",
+    "status": "registered",
+    "verifiableDataRegistry": "Ledger agnostic: a local document store, an HTTPS well-known path, or a Seshat registry",
+    "contactName": "Ahmed Salama",
+    "contactEmail": "",
+    "contactWebsite": "https://github.com/ahmedSalama101/Seshat",
+    "specification": "https://github.com/ahmedSalama101/Seshat/blob/main/docs/DID-METHOD-SESHAT.md"
+}
