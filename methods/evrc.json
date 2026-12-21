@@ -1,0 +1,9 @@
+{
+  "name": "evrc",
+  "status": "registered",
+  "verifiableDataRegistry": "EveryCRED platform",
+  "contactName": "EveryCRED Team (ViitorCloud Technologies)",
+  "contactEmail": "contact@everycred.com",
+  "contactWebsite": "https://everycred.com/",
+  "specification": "https://everycred.github.io/did-evrc-spec/"
+}
