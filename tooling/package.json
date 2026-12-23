@@ -12,7 +12,7 @@
   "scripts": {
     "generate": "node ./generate-index.js",
     "validate": "node ./validate-registry.js",
-    "spec-review": "node ./ai-spec-review.js"
+    "spec-review": "node ./probe.js"
   },
   "author": "Manu Sporny <msporny@digitalbazaar.com> (https://manu.sporny.org/)",
   "contributors": [
