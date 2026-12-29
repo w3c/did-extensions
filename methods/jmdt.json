@@ -1,0 +1,9 @@
+{
+  "name": "jmdt",
+  "status": "registered",
+  "verifiableDataRegistry": "JMDT blockchain (chain ID 7000700)",
+  "contactName": "Jupiter Meta Labs",
+  "contactEmail": "",
+  "contactWebsite": "https://jmdt.io",
+  "specification": "https://docs.jmdt.io/docs/did-jmdt-method"
+}
