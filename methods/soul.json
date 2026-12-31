@@ -1,0 +1,8 @@
+{
+  "name": "soul",
+  "status": "registered",
+  "verifiableDataRegistry": "Soulverse did:soul registry",
+  "contactName": "Soulverse Inc.",
+  "contactWebsite": "https://www.soulverse.world",
+  "specification": "https://github.com/Soulverse-Ecosystem/uni-resolver-driver-did-soul/blob/main/docs/scheme.md"
+}
